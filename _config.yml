@@ -18,7 +18,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Mi primer sitio jekyll
+title: Club de senderismo Torrelavega
 email: diego.collado@educantabria.es
 description: >- # this means to ignore newlines until "baseurl:"
   Este va a ser mi sitio jekyll para el curso 2026-2027.
@@ -27,6 +27,9 @@ url: "https://colladin.github.io" # the base hostname & protocol for your site, 
 twitter_username: Colladin 
 github_username:  Colladin 
 
+header_pages:
+  - about.md 
+  - rutas.md
 # Build settings
 theme: minima
 plugins:

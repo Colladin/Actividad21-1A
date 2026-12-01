@@ -1,18 +1,25 @@
----
-layout: page
-title: About
-permalink: /about/
+
+Autor: Diego Collado
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+## De qué trata este blog
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+Este blog reúne **rutas de senderismo**, consejos de equipo y crónicas de las salidas del club.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
+## Quién escribe
 
+Soy **Diego**, estudiante de informática. Mis aficiones:
 
-[jekyll-organization]: https://github.com/jekyll
+- *Senderismo* por Cantabria
+- Fotografía de paisaje
+- Admirar el paisaje
+### Mi lema
+
+> Cada ruta empieza con un primer paso.
+
+| Afición | Frecuencia |
+|---------|------------|
+| Senderismo | Cada fin de semana |
+| Fotografía | En cada salida |
+
+Puedes ver mi trabajo en [GitHub](https://github.com/Colladin).
