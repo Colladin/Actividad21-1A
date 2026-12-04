@@ -22,8 +22,8 @@ title: Club de senderismo Torrelavega
 email: diego.collado@educantabria.es
 description: >- # this means to ignore newlines until "baseurl:"
   Este va a ser mi sitio jekyll para el curso 2026-2027.
-baseurl: "/Actividad21-1A" # the subpath of your site, e.g. /blog
-url: "https://colladin.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "http://iaw-actividad21-1b-collado-diego.s3-website-REGION.amazonaws.com" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: Colladin 
 github_username:  Colladin 
 
