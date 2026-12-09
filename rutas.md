@@ -2,7 +2,7 @@
 layout: page
 title: Rutas
 author: Diego Collado
-permalink: /about/
+permalink: /rutas/
 ---
 
 ## Catálogo de rutas
