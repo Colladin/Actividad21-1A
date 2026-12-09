@@ -1,15 +1,13 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
+layout: home
+title: Bienvenidos al club
+author: Diego Collado
+---
 
----
-autor: Diego Collado
----
 
 # Bienvenidos al club
 
-![Vista de una ruta de montaña en Cantabria](assets/images/images.jpeg)
-
+![Vista de una ruta de montaña en Cantabria]({{ '/assets/images/images.jpeg' | relative_url }})
 ## Quiénes somos
 
 Somos un grupo de **aficionados** al *senderismo* en Cantabria. Salimos casi todos los fines de semana y compartimos aquí nuestras rutas.
