@@ -19,7 +19,9 @@ Somos un grupo de **aficionados** al *senderismo* en Cantabria. Salimos casi tod
 ### Cómo apuntarse
 
 1. Elige una ruta del [catálogo]({{ '/rutas/' | relative_url }}).
+
 2. Escríbenos por correo.
+
 3. Prepara tu mochila y disfruta.
 
 > La montaña no se conquista, se respeta.
