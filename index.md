@@ -3,7 +3,6 @@ layout: home
 title: Bienvenidos al club
 author: Diego Collado
 ---
-# Bienvenidos al club
 
 ![Vista de una ruta de montaña en Cantabria]({{ '/assets/images/images.jpeg' | relative_url }})
 
