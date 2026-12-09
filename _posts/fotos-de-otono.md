@@ -1,9 +1,14 @@
+---
+layout: post
+title: "Ruta del Pas"
 author: Diego Collado
+categories: fotografia
+tags: [otono, bosque]
 ---
 
 Octubre y noviembre son los mejores meses para **fotografiar** el bosque.
 
-![Hayedo en otoño](/assets/images/otono.jpg)
+![Hayedo en otoño]{{ '/assets/images/otono.jpg' | relative_url }}.
 
 ### Consejos rápidos
 
