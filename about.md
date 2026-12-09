@@ -16,7 +16,6 @@ Soy **Diego**, estudiante de informática. Mis aficiones:
 - *Senderismo* por Cantabria
 - Fotografía de paisaje
 - Admirar el paisaje
-
 ### Mi lema
 
 > Cada ruta empieza con un primer paso.
