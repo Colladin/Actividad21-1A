@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Acerca de
+title: Rutas
 author: Diego Collado
 permalink: /about/
 ---
