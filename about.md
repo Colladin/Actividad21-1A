@@ -1,5 +1,8 @@
-
-Autor: Diego Collado
+---
+layout: page
+title: Acerca de
+author: Diego Collado
+permalink: /about/
 ---
 
 ## De qué trata este blog
@@ -13,6 +16,7 @@ Soy **Diego**, estudiante de informática. Mis aficiones:
 - *Senderismo* por Cantabria
 - Fotografía de paisaje
 - Admirar el paisaje
+
 ### Mi lema
 
 > Cada ruta empieza con un primer paso.

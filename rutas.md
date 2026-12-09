@@ -1,4 +1,8 @@
-autor: Diego Collado
+---
+layout: page
+title: Acerca de
+author: Diego Collado
+permalink: /about/
 ---
 
 ## Catálogo de rutas
